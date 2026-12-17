@@ -55,7 +55,7 @@ export default function ReflectiveFloor() {
           maxDepthThreshold={1.6}
           distortion={0.06}
           distortionMap={noise}
-          color="#1a1418"
+          color="#0b0812"
           metalness={0}
           roughness={0.75}
         />

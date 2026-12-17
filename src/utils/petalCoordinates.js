@@ -9,10 +9,10 @@ const clamp = THREE.MathUtils.clamp
 const smooth = THREE.MathUtils.smoothstep
 
 const PAL = {
-  petal: [[0, '#3f0619'], [0.2, '#7c0f38'], [0.42, '#bf1f5c'], [0.64, '#e4517f'], [0.84, '#f594b1'], [1, '#fcd6df']],
-  innerPetal: [[0, '#4a0626'], [0.4, '#9a1050'], [0.75, '#d43c78'], [1, '#f287ac']],
-  edge: [[0, '#f6a9bf'], [0.55, '#fbc9d3'], [1, '#f1cf9f']],
-  centre: [[0, '#fbedc8'], [0.5, '#ecc58a'], [1, '#c9607f']],
+  petal: [[0, '#2a0208'], [0.2, '#6b0718'], [0.42, '#b0102a'], [0.64, '#d9233a'], [0.84, '#ef5a5a'], [1, '#ffd0c8']],
+  innerPetal: [[0, '#33030f'], [0.4, '#8a0f24'], [0.75, '#cc2438'], [1, '#f06a6a']],
+  edge: [[0, '#f2a0a0'], [0.55, '#ffc8c0'], [1, '#f1cf9f']],
+  centre: [[0, '#fbedc8'], [0.5, '#ecc58a'], [1, '#c94a4a']],
   stem: [[0, '#0d3524'], [0.5, '#1d6a45'], [1, '#4f9d6e']],
   leaf: [[0, '#13492f'], [0.45, '#2f8f5c'], [1, '#a8d8b0']],
   sepal: [[0, '#164a31'], [1, '#86c196']],
@@ -181,7 +181,7 @@ export function buildFlower(entries, { seed = 11, density = 1 } = {}) {
     }
   }
 
-  const TINTS = [new THREE.Color('#9e0f3e'), new THREE.Color('#c2187a'), new THREE.Color('#f7c8d2'), new THREE.Color('#f2d9bf')]
+  const TINTS = [new THREE.Color('#8a0818'), new THREE.Color('#c4142a'), new THREE.Color('#f2b0a8'), new THREE.Color('#f2d2b8')]
   function drawPetal(P, comp, palette, k, dBase, openDelay) {
     const S = petalGuide(P)
     // each petal gets its own nuance: raspberry, magenta, blush or ivory-champagne

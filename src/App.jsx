@@ -7,7 +7,7 @@ import { buildFlower } from './utils/petalCoordinates'
 import Experience from './components/Experience'
 
 // No titles, captions, counts or controls on screen: the sentences are the only text.
-// (Press R to replay the growth.)
+// A small corner watermark is the only exception. (Press R to replay the growth.)
 export default function App() {
   const [data, setData] = useState(null)
   const [playId, setPlayId] = useState(0)
@@ -27,12 +27,15 @@ export default function App() {
   }, [])
 
   return (
-    <Canvas
-      dpr={[1, 2]}
-      gl={{ antialias: false, powerPreference: 'high-performance' }}
-      camera={{ fov: 38, near: 0.05, far: 250, position: [3, 2, 4] }}
-    >
-      {data && <Experience key={playId} atlas={data.atlas} flower={data.flower} playId={playId} />}
-    </Canvas>
+    <div className="stage">
+      <Canvas
+        dpr={[1, 2]}
+        gl={{ antialias: false, powerPreference: 'high-performance' }}
+        camera={{ fov: 38, near: 0.05, far: 250, position: [3, 2, 4] }}
+      >
+        {data && <Experience key={playId} atlas={data.atlas} flower={data.flower} playId={playId} />}
+      </Canvas>
+      <div className="watermark" aria-label="watermark">@mrgautamskr2</div>
+    </div>
   )
 }

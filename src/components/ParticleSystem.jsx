@@ -34,7 +34,7 @@ export default function ParticleSystem({ uniforms, count = 700 }) {
         void main() {
           float d = length(gl_PointCoord - 0.5);
           float a = smoothstep(0.5, 0.0, d) * vA * 0.5;
-          vec3 c = mix(vec3(1.0, 0.72, 0.82), vec3(1.0, 0.86, 0.62), vS);
+          vec3 c = mix(vec3(1.0, 0.55, 0.55), vec3(1.0, 0.86, 0.72), vS);
           gl_FragColor = vec4(c * a, 1.0);
         }`,
     })
